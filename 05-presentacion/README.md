@@ -19,5 +19,5 @@ El PDF final se guarda aquí como `presentacio-final.pdf`.
 
 ## Estado (01/12/2026)
 - **PDF hecho:** `presentacio-consegundas.pdf` (9 diapositivas, catalán, solo azul). Fuente: `presentacio.html` (se regenera con `node render.js presentacio.html presentacio-consegundas.pdf <carpeta-png>`).
-- **Hoja de cálculo en Google Drive:** https://docs.google.com/spreadsheets/d/1YGAk35M9bdQ9Oef8c0pxDYwKRbdEZTaavwYQe8sHIKg — **compartir como "cualquier persona con el enlace puede ver"** antes de entregar.
+- **Hoja de cálculo en Google Drive:** https://docs.google.com/spreadsheets/d/1A9AUkIxzBKxWE-TVsuI4D4a4ZoXHqFGQL3SuTL1uzJ4 — **compartir como "cualquier persona con el enlace puede ver"** antes de entregar.
 - Pendiente de David: comprobar que @consegundas está libre en TikTok e Instagram.

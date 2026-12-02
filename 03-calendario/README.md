@@ -27,3 +27,7 @@ Hoja: `calendari_continguts.csv` (se abre con Excel o se importa en Google Sheet
 | Domingo | Edición + KPI de la semana (`07-kpi`) |
 | Miércoles | Elegir la noticia, grabar jueves |
 | Jueves | Grabar el viernes (tema ya autorizado) |
+
+## Versión visual (02/12/2026)
+- `calendari-consegundas.xlsx`: 3 pestañas (Calendari, Vista setmanal, Resultats), solo azules, con desplegable de estado y fórmulas de resultados. Se genera con `python3 build_xlsx.py calendari-consegundas.xlsx`.
+- En Google Drive: https://docs.google.com/spreadsheets/d/1A9AUkIxzBKxWE-TVsuI4D4a4ZoXHqFGQL3SuTL1uzJ4 (este es el enlace de la presentación). La hoja anterior se ha renombrado como "ANTIC (no fer servir)".
